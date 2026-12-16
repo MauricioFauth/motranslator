@@ -24,6 +24,10 @@
             "@phpcs",
             "@phpstan",
             "@phpunit"
+        ],
+        "update:baselines": [
+            "@php phpstan analyse --generate-baseline",
+            "@php psalm --no-cache --set-baseline=psalm-baseline.xml"
         ]
     },
     "require": {
@@ -33,13 +37,12 @@
     "require-dev": {
         "phpmyadmin/coding-standard": "^5.0",
         "phpstan/extension-installer": "^1.4",
-        "phpstan/phpstan": "^2.1",
+        "phpstan/phpstan": "^2.4",
         "phpstan/phpstan-deprecation-rules": "^2.0",
-        "phpstan/phpstan-phpunit": "^2.0",
-        "phpstan/phpstan-strict-rules": "^2.0",
-        "phpunit/phpunit": "^11.5 || ^12.5 || ^13.3",
-        "psalm/plugin-phpunit": "^0.19.2",
-        "vimeo/psalm": "^6.8"
+        "phpstan/phpstan-phpunit": "^2.1",
+        "phpstan/phpstan-strict-rules": "^2.1",
+        "phpunit/phpunit": "^11.5 || ^12.5 || ^13.5",
+        "vimeo/psalm": "^7.42"
     },
     "suggest": {
         "ext-apcu": "Needed for APCu-backed translation cache"

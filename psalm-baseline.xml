@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<files psalm-version="6.20.13@9dd07528c4f058df1572d40ab2db5c1566a728f2">
+<files psalm-version="7.42.0@deecc8e86e48a33d1e9f6ac199041085344def1d">
   <file src="src/Cache/ApcuCache.php">
     <MixedAssignment>
       <code><![CDATA[$cached]]></code>
@@ -8,13 +8,18 @@
     </MixedAssignment>
     <RedundantConditionGivenDocblockType>
       <code><![CDATA[assert(is_array($translations))]]></code>
-      <code><![CDATA[is_array($translations)]]></code>
     </RedundantConditionGivenDocblockType>
   </file>
   <file src="src/Loader.php">
     <MixedReturnStatement>
       <code><![CDATA[$GLOBALS['lang']]]></code>
     </MixedReturnStatement>
+    <RedundantCondition>
+      <code><![CDATA[$matches['lang']]]></code>
+    </RedundantCondition>
+    <TypeDoesNotContainType>
+      <code><![CDATA['']]></code>
+    </TypeDoesNotContainType>
   </file>
   <file src="src/StringReader.php">
     <MixedAssignment>
@@ -36,8 +41,5 @@
     <PossiblyNullOperand>
       <code><![CDATA[$this->pluralCount]]></code>
     </PossiblyNullOperand>
-    <PossiblyUndefinedArrayOffset>
-      <code><![CDATA[$nplurals[1]]]></code>
-    </PossiblyUndefinedArrayOffset>
   </file>
 </files>
